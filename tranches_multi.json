@@ -1,5 +1,5 @@
 {
-  "last_sync_at_utc": "2026-12-12T07:09:53.776910Z",
+  "last_sync_at_utc": "2026-12-15T10:55:19.171902Z",
   "schema": 1,
   "seen_order_filled_notional": {
     "13350c22-933b-4e11-9bf4-f15696afd62f": "99.99",
@@ -1434,7 +1434,139 @@
       "remaining_notional": "0.02",
       "status": "active",
       "symbol": "TSM"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "IBIT:2026-12",
+      "limit_price": "24.97",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "IBIT"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "ALAB:2026-12",
+      "limit_price": "175.22",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "ALAB"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "AMD:2026-12",
+      "limit_price": "388.17",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "AMD"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "ARM:2026-12",
+      "limit_price": "144.29",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "ARM"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "AVGO:2026-12",
+      "limit_price": "330.81",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "AVGO"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "ASML:2026-12",
+      "limit_price": "1208.01",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "ASML"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "MRVL:2026-12",
+      "limit_price": "140.12",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "MRVL"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "MU:2026-12",
+      "limit_price": "702.79",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "MU"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "NVDA:2026-12",
+      "limit_price": "117.36",
+      "month_key": "2026-12",
+      "notional": "100",
+      "remaining_notional": "100",
+      "status": "active",
+      "symbol": "NVDA"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "PLTR:2026-12",
+      "limit_price": "167.13",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "PLTR"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "TSLA:2026-12",
+      "limit_price": "344.28",
+      "month_key": "2026-12",
+      "notional": "100",
+      "remaining_notional": "100",
+      "status": "active",
+      "symbol": "TSLA"
+    },
+    {
+      "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
+      "filled_notional_total": "0.00",
+      "id": "TSM:2026-12",
+      "limit_price": "307.05",
+      "month_key": "2026-12",
+      "notional": "60",
+      "remaining_notional": "60",
+      "status": "active",
+      "symbol": "TSM"
     }
   ],
-  "updated_at_ny": "2026-12-12T02:09:53.558705-05:00"
+  "updated_at_ny": "2026-12-15T05:55:18.415321-05:00"
 }
