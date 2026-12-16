@@ -1,5 +1,5 @@
 {
-  "last_sync_at_utc": "2026-12-16T07:05:59.669923Z",
+  "last_sync_at_utc": "2026-12-16T21:51:48.033638Z",
   "schema": 1,
   "seen_order_filled_notional": {
     "13350c22-933b-4e11-9bf4-f15696afd62f": "99.99",
@@ -28,6 +28,7 @@
     "3cdd42f0-66f8-42d6-863c-596ac32dd99d": "59.98",
     "3ddd0ab0-76f1-4bdd-978a-022f4591dd82": "59.98",
     "3eff5ec4-9ccc-4ec4-b2de-870969ad2c75": "59.99",
+    "3fce59e8-3ae8-48fb-8286-540cd8ee6691": "59.98",
     "419b8345-75dc-4cad-9cd0-36b3fb0d6120": "59.98",
     "42d406b2-180c-4430-89ed-84f8952aff41": "59.98",
     "43e6d28b-10d8-49b9-b70b-e954216edbff": "59.98",
@@ -1437,12 +1438,12 @@
     },
     {
       "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
-      "filled_notional_total": "0.00",
+      "filled_notional_total": "59.98",
       "id": "IBIT:2026-12",
       "limit_price": "24.97",
       "month_key": "2026-12",
       "notional": "60",
-      "remaining_notional": "60",
+      "remaining_notional": "0.02",
       "status": "active",
       "symbol": "IBIT"
     },
@@ -1568,5 +1569,5 @@
       "symbol": "TSM"
     }
   ],
-  "updated_at_ny": "2026-12-16T02:05:59.495718-05:00"
+  "updated_at_ny": "2026-12-16T16:51:47.476592-05:00"
 }
