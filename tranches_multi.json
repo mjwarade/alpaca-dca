@@ -1,5 +1,5 @@
 {
-  "last_sync_at_utc": "2026-12-29T21:26:36.427644Z",
+  "last_sync_at_utc": "2026-12-30T23:43:52.553348Z",
   "schema": 1,
   "seen_order_filled_notional": {
     "13350c22-933b-4e11-9bf4-f15696afd62f": "99.99",
@@ -8,6 +8,7 @@
     "15e1046a-7822-4a63-a5a5-50c8446e370d": "59.98",
     "162f5234-1e42-4785-9f2b-9653a20646e8": "59.98",
     "1753d7f7-2cbb-4d2c-8f96-be1d2220cf85": "59.98",
+    "1bf1cc82-5c67-426f-8731-fc531374acd4": "59.98",
     "1d052401-0033-46a4-b7ad-955d897398ae": "59.98",
     "1f0a4fc2-dd03-4dff-b43d-fec40a831baf": "59.98",
     "22a4b034-a92a-4bc9-9779-a8c6352e5aaa": "99.99",
@@ -1515,12 +1516,12 @@
     },
     {
       "created_at_ny": "2026-12-15T05:55:18.415321-05:00",
-      "filled_notional_total": "0.00",
+      "filled_notional_total": "59.98",
       "id": "MU:2026-12",
       "limit_price": "702.79",
       "month_key": "2026-12",
       "notional": "60",
-      "remaining_notional": "60",
+      "remaining_notional": "0.02",
       "status": "active",
       "symbol": "MU"
     },
@@ -1569,5 +1570,5 @@
       "symbol": "TSM"
     }
   ],
-  "updated_at_ny": "2026-12-29T16:26:36.343769-05:00"
+  "updated_at_ny": "2026-12-30T18:43:52.440793-05:00"
 }
